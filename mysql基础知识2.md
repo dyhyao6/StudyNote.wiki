@@ -84,8 +84,11 @@ create table studentcource(
 笛卡尔积：将两张表关联，从第一张表取出每条记录，与第二张表每条记录连接 
 select * from a,b;  在from字段后面，可以用，连接多个表，查询结果 就是笛卡尔积 
 mysql> select * from a,b;
+
 `+------+--------+------+---------+`
+
 `| A_ID | A_NAME | A_ID | B_PRICE |`
+
 `+------+--------+------+---------+`
 `|    1 | Apple  |    1 |     2.3 |  有意义`
 `|    2 | Orange |    1 |     2.3 |`
